@@ -1,0 +1,68 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.paper {
+  padding: 30px;
+  width: 100%;
+  max-width: 1200px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.heading {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.editorContainer {
+  height: 500px;
+  width: 100%;
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.actions {
+  display: flex;
+  gap: 16px; 
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.reviewButton {
+  border-color: #1976d2;
+  color: #1976d2;
+}
+
+.reviewButton:hover {
+  background-color: rgba(25, 118, 210, 0.04);
+}
+
+.saveButton {
+  background-color: #2e7d32;
+}
+
+.saveButton:hover {
+  background-color: #1b5e20;
+}
+
+.dialogTitle {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.dialogContent {
+  height: calc(90vh - 120px);
+}
+
+.dialogActions {
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
